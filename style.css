@@ -4,12 +4,20 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+    
 }
 
+html {
+  scroll-behavior: smooth;
+}
 body {
    font-family: "Roboto", sans-serif;
-
 }
+ 
+main{
+    overflow: hidden;
+}
+
 
 .hero-bg {
   background: url('image/bg-img1.jpg') center/cover no-repeat;
