@@ -1,0 +1,218 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+   font-family: "Roboto", sans-serif;
+
+}
+
+.hero-bg {
+  background: url('image/bg-img1.jpg') center/cover no-repeat;
+  height: 900px;
+}
+
+
+.nav-link-custom {
+  position: relative;
+  padding-bottom: 5px;
+}
+
+.nav-link-custom::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0;
+  height: 2px;
+  background-color: orange;
+  transition: width 0.3s ease;
+}
+
+.nav-link-custom:hover::after {
+  width: 100%;
+}
+
+
+
+
+
+.search-btn {
+  background: #ff7a00;
+  color: #fff;
+  border-radius: 8px;
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+}
+
+.offer-bg {
+  background-color: #fbaf83eb;
+
+}
+
+.review-card {
+  background: #ffffff;
+  border: 1px solid #eee;
+  transition: all 0.4s ease;
+}
+
+.carousel-item {
+  transition: transform 0.6s ease-in-out;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  background-color: #000;
+  border-radius: 50%;
+  padding: 18px;
+}
+
+.footer-bg {
+  background-color: #2f2f2f;
+}
+
+.footer-bg ul li {
+  margin-bottom: 6px;
+  color: #cfcfcf;
+}
+
+.footer-bg h6 {
+  color: #ffffff;
+}
+
+.social-icon {
+  width: 32px;
+  height: 32px;
+  background-color: #ff9f1c;
+  color: #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.social-icon:hover {
+  background-color: #ffc107;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* about css */
+
+.hero-bg-about {
+  background: url('image/bg-about.jpg') center/cover no-repeat;
+  height: 650px;
+}
+
+.feature-section {
+  background: linear-gradient(135deg, #ffb66c, #ff8c3a);
+}
+
+.feature-card {
+  background: rgba(255, 255, 255, 0.35);
+  border-radius: 15px;
+  backdrop-filter: blur(6px);
+}
+
+.feature-icon {
+  font-size: 28px;
+  color: #ff7a00;
+}
+
+
+
+/* contact css */
+
+
+
+.contact-left h2 {
+  font-weight: 700;
+}
+
+.contact-info {
+  background: rgba(255, 255, 255, 0.3);
+  padding: 10px 15px;
+  border-radius: 8px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 15px;
+  font-size: 14px;
+}
+
+.contact-form {
+  background: #ffe3c8;
+  padding: 25px;
+  border-radius: 15px;
+}
+
+.form-control {
+  border-radius: 8px;
+  border: none;
+  padding: 12px;
+  font-size: 14px;
+}
+
+.btn-send {
+  background: #ff8c00;
+  border: none;
+  color: #fff;
+  padding: 10px 30px;
+  border-radius: 25px;
+  font-weight: 500;
+}
+
+.btn-send:hover {
+  background: #e67e00;
+}
+
+.map-section {
+  background: #f8f9fa;
+}
+
+.map-wrapper {
+  border-radius: 20px;
+}
+
+.tour-img {
+  height: 300px;
+  object-fit: cover;
+}
+
+
+@media (max-width:576px){
+  .hero-bg-about {
+  height: auto;
+  padding-bottom: 50px;
+  
+}
+.hero-bg {
+ height: auto;
+  padding-bottom: 30px;
+  
+}
+}
